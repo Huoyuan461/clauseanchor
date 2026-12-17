@@ -1,0 +1,22 @@
+{
+  "name": "clauseanchor",
+  "version": "1.0.0",
+  "description": "Verifiable insurance clauses anchored on Stellar + pay-per-query clause agent",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/demo.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "type": "module"
+}

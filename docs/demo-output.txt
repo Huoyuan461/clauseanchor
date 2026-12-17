@@ -1,0 +1,26 @@
+
+> clauseanchor@1.0.0 demo
+> node src/demo.js
+
+ClauseAnchor demo — Stellar testnet
+
+funding demo accounts via Friendbot...
+insurer account : GBMPCSS2CM5QC7EOLUEJVAATHDGCIOT5GJNWTDRWUCGLYGG45CACASLM
+customer account: GA5USR2E2QV3KA2TBSZWFIUYJDSFIFXFSFRRJ72XHDCT5PORNK6IYHCS
+
+policy: Sample Health Policy (demo)
+sha256: df85d04162f665447d9c6c6bc2050d42f3f9e50b5b1dab5f73f070b016634299
+red-flag clauses: 3.1, 4.2, 7.3
+
+anchored on-chain, tx: b3922727aa0df88b67ff553b486cdc9e70af3ba2df7fe09f21bffa2fbf53a0de
+https://stellar.expert/explorer/testnet/tx/b3922727aa0df88b67ff553b486cdc9e70af3ba2df7fe09f21bffa2fbf53a0de
+read back from chain: df85d04162f665447d9c6c6bc2050d42f3f9e50b5b1dab5f73f070b016634299
+match: YES — policy text is tamper-evident
+
+question: How long is the waiting period before illness benefits start?
+paid 0.1 testnet XLM, tx: 23caa106155218165287f49a7ce53b7eb11a75cc4a2795d1c9fab5068d15ec6b
+https://stellar.expert/explorer/testnet/tx/23caa106155218165287f49a7ce53b7eb11a75cc4a2795d1c9fab5068d15ec6b
+payment verified: true (0.1000000 XLM from GA5USR2E2QV3KA2TBSZWFIUYJDSFIFXFSFRRJ72XHDCT5PORNK6IYHCS)
+answer: Clause 3.1 (waiting period): Benefits for illness begin after a 90-day waiting period from the policy start date. Accidents are covered from day one.
+
+demo complete.
